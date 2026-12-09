@@ -6,5 +6,7 @@ metadata:
 spec:
   interval: 1m
   url: https://github.com/toniferr/java-api-gitops.git
+  secretRef:
+    name: github-https-ca
   ref:
     branch: training/01-gitops-flux-foundations
